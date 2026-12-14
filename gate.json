@@ -1,0 +1,9 @@
+{
+  "brand": "Allstar Bitverse",
+  "version": "1.0.0",
+  "api": "http://54.253.109.233/client-api",
+  "ota": "http://54.253.109.233/hotupdate",
+  "ts": 1797223457,
+  "fallbackNote": "Allstar Bitverse v1.0.0 live production AWS 54.253.109.233",
+  "sig": "l68WcQebbhk2luD/DZoYaBkJz4ofsyMqeERpC0eeGzDUz5oBBvpdBKzWhybL176xfL3knB3+C5RXPSaF1YXIDQ=="
+}
